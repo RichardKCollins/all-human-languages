@@ -22,19 +22,85 @@
 
 ## 3. What exists in the open today
 
-| Project | Who runs it | What it does | License | Limits |
-|---|---|---|---|---|
-| [NLLB-200](https://github.com/facebookresearch/fairseq/tree/nllb) ("No Language Left Behind") | Meta AI | Translates directly between any pair of 200 languages ([Nature, June 2024](https://www.nature.com/articles/s41586-024-07335-x)) | Code MIT. Models CC BY-NC 4.0, non-commercial only ([model card](https://huggingface.co/facebook/nllb-200-3.3B)) | The model card calls it a research model, "not released for production deployment", and says it isn't intended for medical or legal text or whole documents |
-| [Firefox Translations](https://github.com/mozilla/translations) (from the EU-funded Bergamot project) | Mozilla | Translates pages entirely on your own device, with no text sent anywhere | Models and code MPL-2.0 | Every model pairs a language with English, so other pairs go through English. Roughly 58–60 languages, by one third-party mirror's count ([example](https://github.com/Quad4-Software/translatasm)), Bengali among them |
-| [LibreTranslate](https://docs.libretranslate.com/guides/supported_languages/) and [Argos Translate](https://github.com/argosopentech/argos-translate) | Small open-source community | Self-hostable translation service and offline library | Code open. Models trained on OPUS open data, CC0 or CC BY 4.0 ([model licenses](https://community.libretranslate.com/t/model-licenses-for-argos-translate/2442)) | Dozens of languages, mostly through English, and a small volunteer base |
-| [OPUS and OPUS-MT](https://opus.nlpl.eu/) | University of Helsinki | Open collection of translated texts and models trained on it | Models CC BY 4.0 | Quality varies with how much open text exists for each language |
-| [MinT](https://www.mediawiki.org/wiki/Content_translation/Machine_Translation/MinT) ("Machine in Translation") | Wikimedia Foundation | Hosts several open models (NLLB-200, OPUS-MT, IndicTrans2, Softcatalà, MADLAD-400) for Wikipedia editors, runnable without a GPU ([source](https://github.com/wikimedia/mediawiki-services-machinetranslation)) | Service MIT. Each model keeps its own license | It inherits NLLB's non-commercial restriction for those languages. It was available in Content Translation for 155 languages at launch, 44 of them with MinT as the only machine translation option ([June 2023](https://diff.wikimedia.org/2023/06/13/mint-supporting-underserved-languages-with-open-machine-translation/)) |
-| [IndicTrans2](https://github.com/AI4Bharat/IndicTrans2) | AI4Bharat, IIT Madras | Translation for over 20 Indian languages, Bengali included | Models CC0, as listed by Wikimedia ([table](https://meta.wikimedia.org/wiki/Machine_learning_models/Production/Machine_translation)) | Indian languages only |
-| [Common Voice](https://commonvoice.mozilla.org/) | Mozilla, with volunteers | Recordings of people reading sentences aloud, checked by other volunteers. Release 27.0 has 42,593 hours in 295 languages, 29,295 hours validated, data cut-off Sept 11, 2026 ([DataPacts summary](https://datapacts.com/datasets/common-voice/)) | CC0, public domain | Mostly read speech, not everyday talk. A newer "Spontaneous Speech" set is much smaller. Speakers can give accent and region, but that information isn't complete |
-| [MMS](https://ai.meta.com/blog/multilingual-model-speech-recognition/) (Massively Multilingual Speech) | Meta AI | Speech recognition and speech synthesis for over 1,100 languages (May 2023) | Models CC BY-NC 4.0, non-commercial ([example model](https://huggingface.co/facebook/mms-tts-xtd)) | The same non-commercial restriction as NLLB |
-| [eSpeak NG](https://github.com/espeak-ng/espeak-ng) | Open-source community | Rule-based speech synthesis and text-to-IPA for many languages. It runs offline and gives the same output every time | GPL-3.0 | Robotic sound and crude rules for many languages, but exact and inspectable |
-| [Wiktionary](https://www.wiktionary.org/), [Lingua Libre](https://lingualibre.org/), [Tatoeba](https://tatoeba.org/) | Wikimedia communities, Tatoeba association | Word pronunciations in IPA, recorded words, and sentences translated into many languages | Open licenses (CC BY-SA and similar) | Coverage is uneven, and the formats differ from one project to the next |
-| [ISO 639-3](https://iso639-3.sil.org/), [Glottolog](https://glottolog.org/), [Unicode CLDR](https://cldr.unicode.org/) | SIL International, Max Planck Institute, Unicode Consortium | Language identifiers and catalogs, and locale data (scripts, formats, names) | Open or free to use, on different terms | They identify and describe languages, but they don't translate or speak them |
+Each project below lists who runs it, what it does, its license and its limits. (Written as lists rather than a table so it pastes cleanly into editors without table support.)
+
+### [NLLB-200](https://github.com/facebookresearch/fairseq/tree/nllb) ("No Language Left Behind")
+
+- Who runs it: Meta AI
+- What it does: Translates directly between any pair of 200 languages ([Nature, June 2024](https://www.nature.com/articles/s41586-024-07335-x))
+- License: Code MIT. Models CC BY-NC 4.0, non-commercial only ([model card](https://huggingface.co/facebook/nllb-200-3.3B))
+- Limits: The model card calls it a research model, "not released for production deployment", and says it isn't intended for medical or legal text or whole documents
+
+### [Firefox Translations](https://github.com/mozilla/translations) (from the EU-funded Bergamot project)
+
+- Who runs it: Mozilla
+- What it does: Translates pages entirely on your own device, with no text sent anywhere
+- License: Models and code MPL-2.0
+- Limits: Every model pairs a language with English, so other pairs go through English. Roughly 58–60 languages, by one third-party mirror's count ([example](https://github.com/Quad4-Software/translatasm)), Bengali among them
+
+### [LibreTranslate](https://docs.libretranslate.com/guides/supported_languages/) and [Argos Translate](https://github.com/argosopentech/argos-translate)
+
+- Who runs it: Small open-source community
+- What it does: Self-hostable translation service and offline library
+- License: Code open. Models trained on OPUS open data, CC0 or CC BY 4.0 ([model licenses](https://community.libretranslate.com/t/model-licenses-for-argos-translate/2442))
+- Limits: Dozens of languages, mostly through English, and a small volunteer base
+
+### [OPUS and OPUS-MT](https://opus.nlpl.eu/)
+
+- Who runs it: University of Helsinki
+- What it does: Open collection of translated texts and models trained on it
+- License: Models CC BY 4.0
+- Limits: Quality varies with how much open text exists for each language
+
+### [MinT](https://www.mediawiki.org/wiki/Content_translation/Machine_Translation/MinT) ("Machine in Translation")
+
+- Who runs it: Wikimedia Foundation
+- What it does: Hosts several open models (NLLB-200, OPUS-MT, IndicTrans2, Softcatalà, MADLAD-400) for Wikipedia editors, runnable without a GPU ([source](https://github.com/wikimedia/mediawiki-services-machinetranslation))
+- License: Service MIT. Each model keeps its own license
+- Limits: It inherits NLLB's non-commercial restriction for those languages. It was available in Content Translation for 155 languages at launch, 44 of them with MinT as the only machine translation option ([June 2023](https://diff.wikimedia.org/2023/06/13/mint-supporting-underserved-languages-with-open-machine-translation/))
+
+### [IndicTrans2](https://github.com/AI4Bharat/IndicTrans2)
+
+- Who runs it: AI4Bharat, IIT Madras
+- What it does: Translation for over 20 Indian languages, Bengali included
+- License: Models CC0, as listed by Wikimedia ([table](https://meta.wikimedia.org/wiki/Machine_learning_models/Production/Machine_translation))
+- Limits: Indian languages only
+
+### [Common Voice](https://commonvoice.mozilla.org/)
+
+- Who runs it: Mozilla, with volunteers
+- What it does: Recordings of people reading sentences aloud, checked by other volunteers. Release 27.0 has 42,593 hours in 295 languages, 29,295 hours validated, data cut-off Sept 11, 2026 ([DataPacts summary](https://datapacts.com/datasets/common-voice/))
+- License: CC0, public domain
+- Limits: Mostly read speech, not everyday talk. A newer "Spontaneous Speech" set is much smaller. Speakers can give accent and region, but that information isn't complete
+
+### [MMS](https://ai.meta.com/blog/multilingual-model-speech-recognition/) (Massively Multilingual Speech)
+
+- Who runs it: Meta AI
+- What it does: Speech recognition and speech synthesis for over 1,100 languages (May 2023)
+- License: Models CC BY-NC 4.0, non-commercial ([example model](https://huggingface.co/facebook/mms-tts-xtd))
+- Limits: The same non-commercial restriction as NLLB
+
+### [eSpeak NG](https://github.com/espeak-ng/espeak-ng)
+
+- Who runs it: Open-source community
+- What it does: Rule-based speech synthesis and text-to-IPA for many languages. It runs offline and gives the same output every time
+- License: GPL-3.0
+- Limits: Robotic sound and crude rules for many languages, but exact and inspectable
+
+### [Wiktionary](https://www.wiktionary.org/), [Lingua Libre](https://lingualibre.org/), [Tatoeba](https://tatoeba.org/)
+
+- Who runs it: Wikimedia communities, Tatoeba association
+- What it does: Word pronunciations in IPA, recorded words, and sentences translated into many languages
+- License: Open licenses (CC BY-SA and similar)
+- Limits: Coverage is uneven, and the formats differ from one project to the next
+
+### [ISO 639-3](https://iso639-3.sil.org/), [Glottolog](https://glottolog.org/), [Unicode CLDR](https://cldr.unicode.org/)
+
+- Who runs it: SIL International, Max Planck Institute, Unicode Consortium
+- What it does: Language identifiers and catalogs, and locale data (scripts, formats, names)
+- License: Open or free to use, on different terms
+- Limits: They identify and describe languages, but they don't translate or speak them
+
 
 ## 4. Why a list of projects doesn't add up to a sustainable open resource
 
