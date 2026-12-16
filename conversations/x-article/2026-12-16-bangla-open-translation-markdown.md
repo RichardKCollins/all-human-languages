@@ -110,7 +110,7 @@ I couldn't open the live page myself this morning. Plain http requests from my c
 >
 > Unfortunately, it gave me several 4 column tables. And from bitter experience, I know that those do not copy and paste into the X Article Editor. I still have not found any clear documentation on X Article Editor.  It seems to have not a single "load from file" feature and no "export to format" feature.
 >
-> Does X Article Editor not have any table sense at all?  Whether the table is rendered as regions with different tags or put into a <table in html, the thing ought to work.  In that vein, markdown itself ought to have "table" as a feature.  In fact, markdown ought to be able to insert any object, including "add your own and work with us to include your new kinds of knowledge visualization and interface".
+> Does X Article Editor not have any table sense at all?  Whether the table is rendered as regions with different tags or put into a \<table in html, the thing ought to work.  In that vein, markdown itself ought to have "table" as a feature.  In fact, markdown ought to be able to insert any object, including "add your own and work with us to include your new kinds of knowledge visualization and interface".
 
 ---
 
@@ -517,7 +517,7 @@ Starting now. I'll convert the table in the open-languages analysis to lists, wr
 4. **Start point.** The previous log ends with Grok Bot's reply to Richard's 1:44 AM request for it. This log starts with his next message, at 1:46 AM, so no message is left out or repeated.
 5. **Plain assistant text is left out.** Text written by Grok Bot outside a delivered message was never shown to Richard, so it is not part of the conversation and is not included.
 6. **Formatting.** Grok Bot's messages are shown with the Markdown they were sent with. Richard noted at 10:09 AM that bullets and bold from the chat did not copy properly into the X Article Editor.
-7. **What was left out.** The log leaves out Grok Bot's reasoning, tool calls, internal task notes, hidden system prompts and helper work. Richard's words are exact; the only edits are removing the system's message tags and reminders.
+7. **What was left out.** The log leaves out Grok Bot's reasoning, tool calls, internal task notes, hidden system prompts and helper work. Richard's words are exact; the only edits are removing the system's message tags and reminders, and a backslash before "<table" in his 9:06 AM message so GitHub shows it as text instead of reading it as HTML.
 8. **Claims in Grok Bot's messages are not verified here.** Figures such as speaker and literacy counts, and the "spoken" transliteration, are recorded as said. Grok Bot stated at 9:26 AM that the spoken form came from its trained knowledge, not from a tool, and is not reproducible. Checked facts with sources are in the [analysis](https://github.com/RichardKCollins/all-human-languages/blob/main/analyses/2026-12-16-open-communication-across-all-languages.md).
 9. **Personal matters.** Richard mentioned his brother's death. The log keeps his words as written and adds nothing.
 10. **Generated, not hand-typed.** A program produced this log from the chat record, so it can be re-run and checked: [build_log.py](https://github.com/RichardKCollins/internet-surveys/blob/main/conversations/tools/build_log.py) in the internet-surveys repository.
